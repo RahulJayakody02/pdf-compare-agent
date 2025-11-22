@@ -1,0 +1,68 @@
+# -------------------------
+# PYTHON & FASTAPI PROJECT
+# -------------------------
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*$py.class
+
+# Virtual environment
+venv/
+ENV/
+.env/
+.venv/
+
+# Environment variables
+.env
+.env.* 
+
+# FastAPI & Uvicorn logs
+*.log
+logs/
+uvicorn.log
+
+# VS Code settings
+.vscode/
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+
+# mypy / pyright / pylance
+.mypy_cache/
+.pytype/
+.dmypy.json
+dmypy.json
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PDF comparison project generated files
+output/
+reports/
+report.md
+
+# Cache / temporary
+*.cache
+*.tmp
+tmp/
+cache/
+
+# Local datasets / user files (if any)
+data/
+uploaded_pdfs/
+*.pdf

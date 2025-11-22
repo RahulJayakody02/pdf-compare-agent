@@ -1,0 +1,6 @@
+# Example requirements - pin or adjust as needed
+pypdf2
+pillow
+openai
+camelot-py
+tabula-py
